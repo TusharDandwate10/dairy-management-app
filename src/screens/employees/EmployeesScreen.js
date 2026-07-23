@@ -12,6 +12,7 @@ import {
 } from 'react-native';
 import { TextInput, Button, HelperText, Searchbar } from 'react-native-paper';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
+import { LinearGradient } from 'expo-linear-gradient';
 import { collection, addDoc, updateDoc, deleteDoc, doc, onSnapshot, query, orderBy } from 'firebase/firestore';
 import { useForm, Controller } from 'react-hook-form';
 import { yupResolver } from '@hookform/resolvers/yup';
@@ -246,7 +247,7 @@ export default function EmployeesScreen() {
         </View>
         <View style={styles.infoRow}>
           <MaterialCommunityIcons name="cash-multiple" size={16} color={COLORS.textSecondary} />
-          <Text style={styles.infoText}>Salary: ${Number(item.salary).toLocaleString()}/month</Text>
+          <Text style={styles.infoText}>Salary: ₹{Number(item.salary).toLocaleString()}/month</Text>
         </View>
       </View>
 

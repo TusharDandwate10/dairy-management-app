@@ -260,7 +260,7 @@ export default function SalesScreen() {
           ...prev
         ]);
       }
-      Alert.alert('Invoiced', `Sales invoice saved for ${selectedCustomer.name}.\nTotal Bill: $${amount.toFixed(2)}`);
+      Alert.alert('Invoiced', `Sales invoice saved for ${selectedCustomer.name}.\nTotal Bill: ₹${amount.toFixed(2)}`);
     } catch (err) {
       console.error("Sales Save Error:", err);
       Alert.alert('Error', 'Could not record invoice.');
@@ -299,11 +299,11 @@ export default function SalesScreen() {
         </View>
         <View style={styles.detailBox}>
           <Text style={styles.detailLabel}>Price/L</Text>
-          <Text style={styles.detailVal}>${item.pricePerLiter.toFixed(2)}</Text>
+          <Text style={styles.detailVal}>₹{item.pricePerLiter.toFixed(2)}</Text>
         </View>
         <View style={[styles.detailBox, { alignItems: 'flex-end' }]}>
           <Text style={styles.detailLabel}>Total Bill</Text>
-          <Text style={styles.amountVal}>${item.totalAmount.toLocaleString(undefined, { minimumFractionDigits: 2 })}</Text>
+          <Text style={styles.amountVal}>₹{item.totalAmount.toLocaleString(undefined, { minimumFractionDigits: 2 })}</Text>
         </View>
       </View>
 
@@ -492,7 +492,7 @@ export default function SalesScreen() {
                   name="pricePerLiter"
                   render={({ field: { onChange, onBlur, value } }) => (
                     <TextInput
-                      label="Sale Price per Liter ($/L)"
+                      label="Sale Price per Liter (₹/L)"
                       mode="outlined"
                       keyboardType="numeric"
                       onBlur={onBlur}
@@ -525,12 +525,12 @@ export default function SalesScreen() {
 
                 <View style={styles.calcRow}>
                   <Text style={styles.calcLabel}>Selling Price Rate:</Text>
-                  <Text style={styles.calcVal}>${(parseFloat(watchPrice) || 0).toFixed(2)}/L</Text>
+                  <Text style={styles.calcVal}>₹{(parseFloat(watchPrice) || 0).toFixed(2)}/L</Text>
                 </View>
 
                 <View style={[styles.calcRow, { borderTopWidth: 1, borderTopColor: COLORS.border, paddingTop: 10, marginTop: 5 }]}>
                   <Text style={styles.totalLabel}>Grand Total Bill:</Text>
-                  <Text style={styles.totalValueAccent}>${liveTotal.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</Text>
+                  <Text style={styles.totalValueAccent}>₹{liveTotal.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</Text>
                 </View>
               </View>
 

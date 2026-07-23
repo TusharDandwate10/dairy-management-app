@@ -26,6 +26,7 @@ export const COLORS = {
   gradients: {
     splash: ['#FFFFFF', '#EAF5FF', '#CFE8FF'],
     primaryButton: ['#6EC6FF', '#4A90E2'],
+    headerCard: ['#2F6FD6', '#4A90E2'],
   }
 };
 

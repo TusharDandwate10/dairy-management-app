@@ -172,7 +172,7 @@ export default function DashboardScreen() {
     },
     {
       title: "Invoice Sales",
-      value: `$${stats.salesCount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`,
+      value: `₹${stats.salesCount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`,
       subtext: "Total recorded billing",
       icon: "currency-usd",
       color: COLORS.warning,
@@ -180,7 +180,7 @@ export default function DashboardScreen() {
     },
     {
       title: "System Expenses",
-      value: `$${stats.expensesCount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`,
+      value: `₹${stats.expensesCount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`,
       subtext: "Operations spendings",
       icon: "cash-minus",
       color: COLORS.error,

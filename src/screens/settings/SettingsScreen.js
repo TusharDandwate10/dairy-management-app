@@ -336,7 +336,7 @@ export default function SettingsScreen() {
                 name="cowRetailPrice"
                 render={({ field: { onChange, onBlur, value } }) => (
                   <TextInput
-                    label="Cow Price ($/L)"
+                    label="Cow Price (₹/L)"
                     mode="outlined"
                     keyboardType="numeric"
                     onBlur={onBlur}
@@ -359,7 +359,7 @@ export default function SettingsScreen() {
                 name="bufRetailPrice"
                 render={({ field: { onChange, onBlur, value } }) => (
                   <TextInput
-                    label="Buffalo Price ($/L)"
+                    label="Buffalo Price (₹/L)"
                     mode="outlined"
                     keyboardType="numeric"
                     onBlur={onBlur}

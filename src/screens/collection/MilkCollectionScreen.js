@@ -299,7 +299,7 @@ export default function MilkCollectionScreen() {
           ...prev
         ]);
       }
-      Alert.alert('Success', `Milk Record logged successfully!\nPay to ${selectedFarmer.name}: $${payout.toFixed(2)}`);
+      Alert.alert('Success', `Milk Record logged successfully!\nPay to ${selectedFarmer.name}: ₹${payout.toFixed(2)}`);
     } catch (err) {
       console.error("Save Collection Error", err);
       Alert.alert('Error', 'Failed to log milk collection.');
@@ -342,11 +342,11 @@ export default function MilkCollectionScreen() {
         </View>
         <View style={styles.detailBox}>
           <Text style={styles.detailLabel}>Rate/L</Text>
-          <Text style={styles.detailVal}>${item.rate.toFixed(2)}</Text>
+          <Text style={styles.detailVal}>₹{item.rate.toFixed(2)}</Text>
         </View>
         <View style={[styles.detailBox, { alignItems: 'flex-end' }]}>
           <Text style={styles.detailLabel}>Amount</Text>
-          <Text style={styles.payoutText}>${item.totalAmount.toLocaleString(undefined, { minimumFractionDigits: 2 })}</Text>
+          <Text style={styles.payoutText}>₹{item.totalAmount.toLocaleString(undefined, { minimumFractionDigits: 2 })}</Text>
         </View>
       </View>
 
@@ -601,12 +601,12 @@ export default function MilkCollectionScreen() {
                 
                 <View style={styles.calcRow}>
                   <Text style={styles.calcLabel}>Calculated Rate/Liter:</Text>
-                  <Text style={styles.calcRateAccent}>${liveRate.toFixed(2)} / Liter</Text>
+                  <Text style={styles.calcRateAccent}>₹{liveRate.toFixed(2)} / Liter</Text>
                 </View>
 
                 <View style={[styles.calcRow, { borderTopWidth: 1, borderTopColor: COLORS.border, paddingTop: 10, marginTop: 5 }]}>
                   <Text style={styles.totalLabel}>Total Payout Estim.:</Text>
-                  <Text style={styles.totalValueAccent}>${liveTotal.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</Text>
+                  <Text style={styles.totalValueAccent}>₹{liveTotal.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</Text>
                 </View>
               </View>
 

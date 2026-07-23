@@ -145,7 +145,7 @@ export default function ExpensesScreen() {
           ...prev
         ]);
       }
-      Alert.alert('Success', `Expense of $${record.amount.toFixed(2)} logged successfully.`);
+      Alert.alert('Success', `Expense of ₹${record.amount.toFixed(2)} logged successfully.`);
     } catch (err) {
       console.error(err);
       Alert.alert('Error', 'Failed to store expense.');
@@ -166,7 +166,7 @@ export default function ExpensesScreen() {
           <MaterialCommunityIcons name={getCategoryIcon(item.category)} size={18} color={COLORS.primaryDark} style={{ marginRight: 6 }} />
           <Text style={styles.categoryLabel}>{item.category}</Text>
         </View>
-        <Text style={styles.amountText}>-${parseFloat(item.amount).toFixed(2)}</Text>
+        <Text style={styles.amountText}>-₹{parseFloat(item.amount).toFixed(2)}</Text>
       </View>
       <Text style={styles.descriptionText}>{item.description}</Text>
       <View style={styles.cardFooter}>
@@ -187,7 +187,7 @@ export default function ExpensesScreen() {
           end={{ x: 1, y: 1 }}
         >
           <Text style={styles.metricsLabel}>Aggregate Operational Debits</Text>
-          <Text style={styles.metricsVal}>${totalExpenses.toLocaleString(undefined, { minimumFractionDigits: 2 })}</Text>
+          <Text style={styles.metricsVal}>₹{totalExpenses.toLocaleString(undefined, { minimumFractionDigits: 2 })}</Text>
           <Text style={styles.metricsSubText}>Real-time synchronization with ledger books</Text>
         </LinearGradient>
       </Card>
@@ -283,7 +283,7 @@ export default function ExpensesScreen() {
                   name="amount"
                   render={({ field: { onChange, onBlur, value } }) => (
                     <TextInput
-                      label="Spent Amount ($ USD)"
+                      label="Spent Amount (₹)"
                       mode="outlined"
                       keyboardType="numeric"
                       onBlur={onBlur}

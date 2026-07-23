@@ -169,7 +169,7 @@ export default function ReportsScreen() {
               <Text style={styles.finLabel}>Retail Sales Income</Text>
             </View>
             <Text style={[styles.finAmount, { color: COLORS.success }]}>
-              +${stats.salesRevenue.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+              +₹{stats.salesRevenue.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
             </Text>
           </View>
 
@@ -180,7 +180,7 @@ export default function ReportsScreen() {
               <Text style={styles.finLabel}>Milk Collections Payout</Text>
             </View>
             <Text style={[styles.finAmount, { color: COLORS.error }]}>
-              -${stats.collectionsPayout.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+              -₹{stats.collectionsPayout.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
             </Text>
           </View>
 
@@ -191,7 +191,7 @@ export default function ReportsScreen() {
               <Text style={styles.finLabel}>General Operational Costs</Text>
             </View>
             <Text style={[styles.finAmount, { color: COLORS.error }]}>
-              -${stats.expensesAmount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+              -₹{stats.expensesAmount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
             </Text>
           </View>
 
@@ -202,7 +202,7 @@ export default function ReportsScreen() {
             <Text style={styles.netLabel}>Net Operating Balance:</Text>
             <View style={[styles.netBadge, { backgroundColor: isProfitable ? 'rgba(46, 204, 113, 0.12)' : 'rgba(231, 76, 60, 0.12)' }]}>
               <Text style={[styles.netValText, { color: isProfitable ? COLORS.success : COLORS.error }]}>
-                {isProfitable ? '+' : ''}${netOperations.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+                {isProfitable ? '+' : ''}₹{netOperations.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
               </Text>
             </View>
           </View>
